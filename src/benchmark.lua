@@ -109,7 +109,7 @@ return function(Roact, ReactRoblox)
 
 		-- Prevent the CLI from closing while the benchmark is in progress.
 		while not isComplete do
-			wait(1)
+			task.wait(1)
 		end
 
 		if error_ then

@@ -48,7 +48,7 @@ describe("Concurrent example tests", function()
 
 		local viewPortFrame = rootInstance:findFirstChildWhichIsA("ViewportFrame")
 
-		wait()
+		task.wait()
 
 		jestExpect(viewPortFrame).toBeDefined()
 		jestExpect(viewPortFrame.CurrentCamera).toBeDefined()

@@ -74,11 +74,11 @@ return function(Roact, ReactRoblox, Scheduler)
 
 		local stop = bootstrap(rootInstance, Benchmark)
 
-		wait(config.minTime)
+		task.wait(config.minTime)
 
 		local sampleDelta = 1 / 30
 		while #values < config.minSamples do
-			wait(sampleDelta)
+			task.wait(sampleDelta)
 		end
 
 		stop()

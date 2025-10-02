@@ -59,7 +59,7 @@ describe("useFrame", function()
 			return Roact.createElement("Folder")
 		end)
 
-		wait()
+		task.wait()
 		jestExpect(Connect).toHaveBeenCalledTimes(1)
 	end)
 end)

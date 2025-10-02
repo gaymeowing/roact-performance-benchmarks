@@ -63,7 +63,7 @@ return function(Roact, ReactRoblox, Scheduler)
 
 			rootInstance.ChildAdded:Wait()
 			stop()
-			wait()
+			task.wait()
 			rootInstance:ClearAllChildren()
 		end
 
